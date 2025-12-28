@@ -1,0 +1,42 @@
+body{
+    background-color:cadetblue;
+}
+.mainbar{
+    height:80px;
+    background-color: black;
+    color: #f4fc03;
+    text-align: center;
+    justify-content: center;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 60px;
+}
+.mainbox{
+    flex-wrap: wrap;
+    /* background-color: red; */
+    display:flex;
+    width:1280px;
+    justify-content: center;
+    
+   
+}
+#singlebox{
+    /* background-color: black; */
+    background-color: #f4fc03;
+    padding-left: 10px;
+    height: 320px;
+    width: 300px;
+    margin-left:10px;
+    margin-top:10px;
+    flex-wrap: wrap;
+    border-radius: 0.5cm;
+
+}
+#photo{
+    height: 180px;
+    width:280px;
+    margin-top: 10px;
+    background-color: black ;
+    display: flex;
+    justify-content: center;
+}

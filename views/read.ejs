@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="\stylesheet\read.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <div class="mainbar">
+    <h1 >students data base</h1>
+    </div>
+    <div class="mainbox">
+    <% dataArray.forEach((val)=>{%>
+        <div id="singlebox">
+            <div id="photo">
+                <img src="<%=val.imgurl%>" alt="uploaded image">
+                      </div>
+            <strong>name:-</strong><%=val.name%>
+            <br>
+            <strong>roolNo:-</strong><%=val.rollno%>
+            <br>
+            <strong>email:-</strong><%=val.email%>
+            <form action="/dele"  method="post">
+                <input type="hidden" name="m" value="<%=val.rollno%>">
+                <button type="submit">delete</button>
+            </form>
+        
+            <form action="/updatepage"  method="post">
+                <input type="hidden" name="userid" value="<%=val._id%>">
+                <input type="hidden" name="mn" value="<%=val.name%>">
+                  <input type="hidden" name="pn" value="<%=val.rollno%>">
+                    <input type="hidden" name="nn" value="<%=val.email%>">
+                <button type="submit">update</button>
+            </form>
+            
+        </div>
+
+    <%})%>
+  </div>
+    
+</body>
+</html>

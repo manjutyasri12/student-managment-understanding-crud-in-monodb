@@ -1,0 +1,221 @@
+.boxclass{
+    display:flex;
+    /* background-color: red; */
+    margin-left: 200px;
+     margin-right: 200px;
+     margin-top: 50px;
+     height: 400px;
+
+}
+.mbar{
+    height: 80px;
+    display: flex;
+    background-color: black;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 50px;
+    color: white;
+}
+.man{
+    margin-left: 220px;
+    width:100px;
+    /* background-color: aliceblue; */
+    color: white;
+    font-size: 10px;
+    margin-top: 30px;
+    color: #57f542;
+    
+
+}
+#manju{
+    color: white;
+}
+.mbarimg{
+    /* height: 50px; */
+    width:79px;
+    margin-left: 250px;
+}
+#mt{
+    margin-left: 20px;
+}
+.createuser{
+     margin-top: 10px;
+    /* margin-left: 350px; */
+    background-color:#42a4f5;
+    width: 250px;
+    text-align: center;
+    border-radius: 1cm;
+    height: 300px;
+    
+
+
+}
+.createuser:hover{
+    background-color:#57f542;
+    transform: scale(1.05);
+    cursor: pointer;
+
+}
+#cu{
+    /* margin-top: 50px; */
+    text-transform: uppercase;
+    color:black;
+    font-weight: Bold;
+    font-size:25px;
+   margin-top: 30px;
+    margin-left: 25px;
+    background-color:white;
+    width:200px;
+    border-radius: 1cm;
+}
+.nb{
+    background-color:yellow;
+    color: black;
+    text-align: center;
+    margin-top: 50px;
+    border: none;
+    border-radius: 2cm;
+}
+.rb{
+   background-color:yellow;
+    color: black;
+    text-align: center;
+    margin-top:8px;
+    border: none;
+    border-radius: 2cm;
+}
+.eb{
+    background-color:yellow;
+    color: black;
+    text-align: center;
+    margin-top: 8px;
+    border: none;
+    border-radius: 2cm;
+}
+.ib{
+  background-color:yellow;
+    color: black;
+    text-align: center;
+    margin-top: 8px;
+    border: none;
+    border-radius: 2cm;
+}
+.sb{
+    background-color:white;
+    color: black    ;
+    text-align: center;
+    margin-top: 10px;
+    border: none;
+    border-radius: 2cm;
+    width:100px;
+}
+.sb:hover{
+    background-color:#0fb2ba;
+    transform: scale(1.2);
+}
+.readuser{
+     margin-top: 10px;
+     margin-left: 50px;
+    background-color:#42a4f5;
+    width: 250px;
+    text-align: center;
+    border-radius: 1cm;
+    height:300px;
+
+}
+.readuser:hover{
+    background-color:#f5e042;
+    transform: scale(1.05);
+cursor: pointer;
+}
+#ru{
+    /* margin-top: 50px; */
+    text-transform: uppercase;
+    color:black;
+    font-weight: Bold;
+    font-size:25px;
+    margin-top: 30px;
+    margin-left: 25px;
+     background-color: white;
+    width:200px;
+    border-radius: 1cm;
+}
+.serb{
+
+background-color:yellow;
+    color: black;
+    text-align: center;
+    margin-top: 50px;
+    border: none;
+    border-radius: 2cm;
+    /* width:100px; */
+}
+.sersub{
+    background-color:white;
+    color: black;
+    text-align: center;
+    margin-top: 20px;
+    border: none;
+    border-radius: 2cm;
+    width:100px;
+}
+.sersub:hover{
+    background-color: #0fb2ba;
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+
+.deleteuser{
+    margin-top: 10px;
+     margin-left: 50px;
+    background-color:#42a4f5;
+    width: 250px;
+    text-align: center;
+    border-radius: 1cm;
+ height:300px;
+}
+.deleteuser:hover{
+    background-color:red;
+    transform: scale(1.05);
+cursor: pointer;
+}
+#du{
+    /* margin-top: 50px; */
+    
+    text-transform: uppercase;
+    color:black;
+    font-weight: Bold;
+    font-size:25px;
+    background-color:white;
+    margin-top: 30px;
+    margin-left: 25px;
+    width:200px;
+    border-radius: 1cm;
+}
+.ds{
+    background-color:white;
+    color: black;
+    text-align: center;
+    margin-top: 20px;
+    border: none;
+    border-radius: 2cm;
+    width:100px;
+}
+.ds:hover{
+    background-color: #0fb2ba;
+    transform: scale(1.2);
+}
+
+
+.db{
+   
+    background-color:yellow;
+    color: black;
+    text-align: center;
+    margin-top: 50px;
+    border: none;
+    border-radius: 2cm;
+    /* width:100px;  */
+}
