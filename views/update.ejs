@@ -4,17 +4,25 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="\stylesheet\update.css">
+       <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 <body>
-    <h1>update page</h1>
+    <div class="mainbar1">
+    <h1 >update <%=name1%></h1>
+    </div>
+    <div class="upbox">
+        <div class="updateuser">
+    <h1 id="uu">update page</h1>
 
     <form action="/update" method="post">
         <input type="hidden" name="userid" value="<%=id1%>">
-        <input type="text" name="m1" placeholder="enter the name" value="<%=name1%>">
-           <input type="number" name="p1" placeholder="enter the rollno" value="<%=rollno1%>">
-              <input type="emial" name="n1" placeholder="enter the email" value="<%=email1%>">
-              <input type="submit" value="submit">
+        <input class="nb1" type="text" name="m1" placeholder="enter the name" value="<%=name1%>">
+           <input class="rb1" type="number" name="p1" placeholder="enter the rollno" value="<%=rollno1%>">
+              <input  class="eb1"type="emial" name="n1" placeholder="enter the email" value="<%=email1%>">
+              <input  class="sb1"type="submit" value="submit">
     </form>
-    
+    </div>
+    </div>
 </body>
 </html>

@@ -1,0 +1,85 @@
+.mainbar1{
+    height:80px;
+    background-color: black;
+    color: #f4fc03;
+    text-align: center;
+    justify-content: center;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 60px;
+}
+
+.upbox{
+      display:flex;
+        /* background-color: red; */
+        margin-left: 200px;
+        margin-right: 200px;
+        margin-top: 50px;
+        height: 400px;
+
+}
+.updateuser{
+       margin-top: 10px;
+    margin-left: 350px;
+    background-color:#42a4f5;
+    width: 250px;
+    text-align: center;
+    border-radius: 1cm;
+    height: 300px;
+}
+#uu{
+     text-transform: uppercase;
+    color:black;
+    font-weight: Bold;
+    font-size:25px;
+   margin-top: 30px;
+    margin-left: 25px;
+    background-color:white;
+    width:200px;
+    border-radius: 1cm;
+}
+.nb1{
+    background-color:yellow;
+    color: black;
+    text-align: center;
+    margin-top: 50px;
+    border: none;
+    border-radius: 2cm;
+}
+.rb1{
+   background-color:yellow;
+    color: black;
+    text-align: center;
+    margin-top:8px;
+    border: none;
+    border-radius: 2cm;
+}
+.eb1{
+    background-color:yellow;
+    color: black;
+    text-align: center;
+    margin-top: 8px;
+    border: none;
+    border-radius: 2cm;
+}
+.ib1{
+  background-color:yellow;
+    color: black;
+    text-align: center;
+    margin-top: 8px;
+    border: none;
+    border-radius: 2cm;
+}
+.sb1{
+    background-color:white;
+    color: black    ;
+    text-align: center;
+    margin-top: 10px;
+    border: none;
+    border-radius: 2cm;
+    width:100px;
+}
+.sb1:hover{
+    background-color:#0fb2ba;
+    transform: scale(1.2);
+}

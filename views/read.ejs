@@ -17,16 +17,22 @@
             <div id="photo">
                 <img src="<%=val.imgurl%>" alt="uploaded image">
                       </div>
+                      <div id="nameid">
             <strong>name:-</strong><%=val.name%>
-            <br>
-            <strong>roolNo:-</strong><%=val.rollno%>
-            <br>
-            <strong>email:-</strong><%=val.email%>
+            </div>
+            <div id="rollid">
+    
+            <strong>rollNo:-</strong><%=val.rollno%>
+            </div>
+             <div id="emailid">
+            <strong>Email:-</strong><%=val.email%>
+            </div>
+            <div id="deleid">
             <form action="/dele"  method="post">
                 <input type="hidden" name="m" value="<%=val.rollno%>">
                 <button type="submit">delete</button>
-            </form>
-        
+            </form></div>
+        <div id="updateid">
             <form action="/updatepage"  method="post">
                 <input type="hidden" name="userid" value="<%=val._id%>">
                 <input type="hidden" name="mn" value="<%=val.name%>">
@@ -34,7 +40,7 @@
                     <input type="hidden" name="nn" value="<%=val.email%>">
                 <button type="submit">update</button>
             </form>
-            
+            </div>
         </div>
 
     <%})%>
